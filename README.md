@@ -1,2 +1,10 @@
-# lets-play-support-public
-repo for hosting privacy and support pages for lets play 
+# Let's Play
+
+Official support and legal information for the **Let's Play** iOS app.
+
+## Links
+* [Privacy Policy](./privacy)
+* [Support](./support)
+
+## Contact
+For questions, feedback, or support inquiries, please visit our [Support page](./support).
